@@ -1,0 +1,22 @@
+.exphero-settings-wrap .form-table th {
+	width: 220px;
+}
+
+#exphero-movie-repeater {
+	max-width: 640px;
+}
+
+.exphero-movie-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 10px;
+}
+
+.exphero-movie-row .select2-container {
+	flex: 0 0 320px;
+}
+
+#exphero-add-movie {
+	margin-top: 4px;
+}

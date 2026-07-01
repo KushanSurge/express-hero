@@ -1,0 +1,159 @@
+.exphero-hero {
+	position: relative;
+	width: 100%;
+	background: #0a0a0a;
+	font-family: var(--exphero-font-family, 'Montserrat', sans-serif);
+	color: #fff;
+	overflow: hidden;
+}
+
+.exphero-hero__inner {
+	max-width: 1440px;
+	width: 90%;
+	margin: 0 auto;
+	padding: 48px 0 32px;
+}
+
+.exphero-hero__main {
+	position: relative;
+	width: 100%;
+	border-radius: 16px;
+	overflow: hidden;
+}
+
+.exphero-hero__slide {
+	position: relative;
+	min-height: 560px;
+	display: flex;
+	align-items: flex-end;
+}
+
+.exphero-hero__bg {
+	position: absolute;
+	inset: 0;
+	background-size: cover;
+	background-position: center;
+	z-index: 0;
+}
+
+.exphero-hero__slide::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(0deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.35) 45%, rgba(0, 0, 0, 0.15) 100%);
+	z-index: 1;
+}
+
+.exphero-hero__content {
+	position: relative;
+	z-index: 2;
+	max-width: 640px;
+	padding: 48px;
+}
+
+.exphero-hero__title {
+	font-family: var(--exphero-font-family, 'Montserrat', sans-serif);
+	font-weight: 800;
+	font-size: 42px;
+	line-height: 1.15;
+	text-transform: uppercase;
+	margin: 0 0 12px;
+}
+
+.exphero-hero__meta {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 14px;
+	font-size: 14px;
+	color: #d7d7d7;
+}
+
+.exphero-hero__year {
+	font-weight: 600;
+}
+
+.exphero-hero__overview {
+	font-size: 15px;
+	line-height: 1.6;
+	color: #e6e6e6;
+	margin: 0 0 18px;
+	max-width: 560px;
+}
+
+.exphero-hero__cast {
+	font-size: 13px;
+	color: #b7b7b7;
+	margin: 0 0 22px;
+}
+
+.exphero-hero__cta {
+	display: inline-block;
+	padding: 12px 32px;
+	background: #7c3aed;
+	color: #fff;
+	font-weight: 700;
+	font-size: 14px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-decoration: none;
+	border-radius: 8px;
+	transition: background-color 0.2s ease;
+}
+
+.exphero-hero__cta:hover,
+.exphero-hero__cta:focus {
+	background: #6d28d9;
+	color: #fff;
+}
+
+.exphero-hero__thumbs {
+	margin-top: 20px;
+	padding: 4px 0;
+}
+
+.exphero-hero__thumb {
+	width: 110px;
+	height: 150px;
+	border-radius: 8px;
+	overflow: hidden;
+	cursor: pointer;
+	opacity: 0.55;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.exphero-hero__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.exphero-hero__thumb:hover {
+	opacity: 0.85;
+}
+
+.exphero-hero__thumbs .swiper-slide-thumb-active {
+	opacity: 1;
+	transform: translateY(-4px);
+}
+
+@media (max-width: 782px) {
+	.exphero-hero__slide {
+		min-height: 460px;
+	}
+
+	.exphero-hero__content {
+		padding: 28px;
+		max-width: 100%;
+	}
+
+	.exphero-hero__title {
+		font-size: 28px;
+	}
+
+	.exphero-hero__thumb {
+		width: 80px;
+		height: 110px;
+	}
+}
